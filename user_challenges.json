@@ -1,0 +1,9 @@
+{
+  "7249180934": [
+    {
+      "title": "Check palindrome",
+      "solution": "def is_palindrome(s):\n    return s == s[::-1]",
+      "solved": false
+    }
+  ]
+}
